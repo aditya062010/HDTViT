@@ -1,0 +1,24 @@
+result_id,analysis,dataset,status_at_delivery,export_after_completion
+R01,Synthetic example images,Archived synthetic data,Original figure included,figures/all_23/R01.pdf; PNG; SVG
+R02,Accuracy and macro-F1,Archived synthetic data,Original figure included,figures/all_23/R02.pdf; PNG; SVG
+R03,Validation learning curves,Archived synthetic data,Original figure included,figures/all_23/R03.pdf; PNG; SVG
+R04,Confusion matrices,Archived synthetic data,Original figure included,figures/all_23/R04.pdf; PNG; SVG
+R05,Noise robustness,Archived synthetic data,Original figure included,figures/all_23/R05.pdf; PNG; SVG
+R06,Synthetic domain shift,Archived synthetic data,Original figure included,figures/all_23/R06.pdf; PNG; SVG
+R07,Reliability calibration,Archived synthetic data,Original figure included,figures/all_23/R07.pdf; PNG; SVG
+R08,Micro-average ROC,Archived synthetic data,Original figure included,figures/all_23/R08.pdf; PNG; SVG
+R09,PCA feature space,Archived synthetic data,Original figure included,figures/all_23/R09.pdf; PNG; SVG
+R10,Parameters and CPU latency,Archived synthetic data,Original figure included,figures/all_23/R10.pdf; PNG; SVG
+R11,Adaptive fusion gate,Archived synthetic data,Original figure included,figures/all_23/R11.pdf; PNG; SVG
+R12,Parameter/F1 trade-off,Archived synthetic data,Original figure included,figures/all_23/R12.pdf; PNG; SVG
+R13,Class-wise recall,Archived synthetic data,Original figure included,figures/all_23/R13.pdf; PNG; SVG
+R14,"Accuracy, precision, recall and macro-F1",PlantVillage RGB,Code included; actual training required,figures/all_23/R14.pdf; PNG; SVG
+R15,Per-disease F1,PlantVillage RGB,Code included; actual training required,figures/all_23/R15.pdf; PNG; SVG
+R16,Normalized confusion matrices,PlantVillage RGB,Code included; actual training required,figures/all_23/R16.pdf; PNG; SVG
+R17,Micro-ROC/AUC,PlantVillage RGB,Code included; actual training required,figures/all_23/R17.pdf; PNG; SVG
+R18,Micro precision-recall/AP,PlantVillage RGB,Code included; actual training required,figures/all_23/R18.pdf; PNG; SVG
+R19,Calibration/ECE,PlantVillage RGB,Code included; actual training required,figures/all_23/R19.pdf; PNG; SVG
+R20,Training and validation convergence,PlantVillage RGB,Code included; actual training required,figures/all_23/R20.pdf; PNG; SVG
+R21,Parameters and latency,PlantVillage RGB,Code included; actual training required,figures/all_23/R21.pdf; PNG; SVG
+R22,Crop-wise accuracy,PlantVillage RGB,Code included; actual training required,figures/all_23/R22.pdf; PNG; SVG
+R23,Paired group-bootstrap superiority,PlantVillage RGB,Code included; actual training required,figures/all_23/R23.pdf; PNG; SVG
