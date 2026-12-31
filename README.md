@@ -1,4 +1,4 @@
-# HDTViT — Complete 23-result VS Code project
+# HDTViT — Complete project
 
 This project accompanies the 13-page IEEE TETCI HDTViT research draft. It distinguishes **existing synthetic diagnostic results** from **future agricultural benchmark results**. All original prediction arrays, tabulated scores, figure PDFs and the exact generated dataset are preserved. There are 13 figures (one input illustration + 12 analysis figures), not 13 independently collected experiments. The local CNN baseline outperformed the proposed fusion model on mean macro-F1 in the archived synthetic task. The synthetic evidence does not establish agricultural accuracy.
 
